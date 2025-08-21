@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MOHAMMED ALAFIFI — Portfolio</title>
+  <meta name="description" content="محمد العفيفي — مسوق رقمي ومصمم جرافيك محترف ومطوّر ويب. أعمال، مهارات، تواصل.">
+  <link rel="icon" href="data/MX.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;1000&family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <div class="brand">
+        <span>MOHAMMED ALAFIFI</span>
+      </div>
+      <button class="menu-toggle" aria-label="القائمة">☰</button>
+      <nav>
+        <a href="#about">عنّي</a>
+        <a href="#projects">المشاريع</a>
+        <a href="#skills">المهارات</a>
+        <a href="#contact">تواصل</a>
+        <button class="theme-toggle" aria-label="الوضع الليلي">✦</button>
+        <a class="lang" href="index-en.html">English</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container wrap">
+        <div class="content reveal">
+          <span class="badge">مسوق رقمي · مصمم جرافيك · مطوّر ويب</span>
+          <h1 class="title">أبني لك حضورًا رقميًا <strong>مؤثرًا</strong> يُقنع عملاءك ويُميّز علامتك.</h1>
+          <p class="subtitle">
+            حلول متكاملة في التسويق، التصميم، وتطوير الويب — من الفكرة إلى الإطلاق مع نتائج قابلة للقياس.
+          </p>
+          <div class="ctas">
+            <a class="btn" href="#projects">مشاهدة الأعمال</a>
+            <a class="btn secondary" href="MOHAMMED ALAFIFI-CV.pdf" download>تنزيل السيرة الذاتية</a>
+            <a class="btn ghost" href="https://wa.me/970598986585" target="_blank" rel="noopener">واتساب</a>
+          </div>
+        </div>
+        <div class="portrait reveal">
+          <img loading="lazy" src="images/works/profile.jpg" alt="صورة محمد العفيفي" />
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <div class="head"><h2>عنّي</h2><p>نبذة تعريفية </p></div>
+        <div class="about card reveal">
+          <p>
+            أنا <strong>محمد العفيفي</strong> — مسوق رقمي ومصمم جرافيك محترف ومطور ويب. أمتلك خبرات ومهارات متعددة في إدارة صفحات التواصل الاجتماعي، كتابة وصناعة المحتوى، وكتابة المقالات والتقارير، والتفاعل مع الجمهور وتقديم خدمة عملاء متميزة. أجيد تصميم الإعلانات، تعديل الصور، ومونتاج الفيديوهات باحترافية. كما أعمل على إدارة الحملات الإعلانية، إعداد الخطط التسويقية، تصميم واجهات المستخدم، وتطوير مواقع الويب، بالإضافة إلى إدخال وتدقيق واستخراج البيانات بدقة عالية. أتميز بسرعة الإنجاز، والاهتمام بالتفاصيل،...
+          </p>
+          <div class="about-cta">
+            <a class="chip" href="mailto:Mohammedhassanalafifi@gmail.com">✉️ Mohammedhassanalafifi@gmail.com</a>
+            <a class="chip" href="tel:+970567839922">📞 +970598986585</a>
+            <div id="social-dynamic" class="social"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="head">
+          <h2>مشاريعي المختارة</h2>
+          <div class="filters">
+            <button class="pill active" data-filter="all">الكل</button>
+            <button class="pill" data-filter="restaurant">مطاعم</button>
+            <button class="pill" data-filter="ecommerce">متاجر</button>
+            <button class="pill" data-filter="app">تطبيقات</button>
+          </div>
+        </div>
+        <div class="grid cols-3" id="project-grid">
+          <article class="project card reveal" data-cat="restaurant">
+            <figure><img loading="lazy" src="images/works/بيتزا ايطالي.png" alt="بيتزا إيطالي"></figure>
+            <div class="meta"><div><span class="tag">مطعم</span><span class="tag">سوشيال</span></div><h3>بيتزا إيطالي —  محتوى دعائي</h3></div>
+          </article>
+          <article class="project card reveal" data-cat="restaurant">
+            <figure><img loading="lazy" src="images/works/شاورما سوري.png" alt="شاورما سوري"></figure>
+            <div class="meta"><div><span class="tag">مطعم</span><span class="tag">سوشيال</span></div><h3>شاورما سوري — محتوى دعائي</h3></div>
+          </article>
+          <article class="project card reveal" data-cat="ecommerce">
+            <figure><img loading="lazy" src="images/works/متجر ملابس.png" alt="متجر ملابس"></figure>
+            <div class="meta"><div><span class="tag">متجر</span><span class="tag">واجهة موبايل</span></div><h3>متجر ملابس — تطبيق جوال</h3></div>
+          </article>
+          <article class="project card reveal" data-cat="app">
+            <figure><img loading="lazy" src="images/works/مكتبة الكترونية_موبايل.png" alt="مكتبة إلكترونية"></figure>
+            <div class="meta"><div><span class="tag">تطبيق</span><span class="tag">واجهة موبايل</span></div><h3>مكتبة إلكترونية — تطبيق جوال</h3></div>
+          </article>
+          <article class="project card reveal" data-cat="restaurant">
+            <figure><img loading="lazy" src="images/works/سوبر بيتزا.png" alt="سوبر بيتزا"></figure>
+            <div class="meta"><div><span class="tag">مطعم</span><span class="tag">سوشيال</span></div><h3>سوبر بيتزا — محتوى دعائي</h3></div>
+          </article>
+          <article class="project card reveal" data-cat="restaurant">
+            <figure><img loading="lazy" src="images/works/حواوشي لحمة.png" alt="حواوشي"></figure>
+            <div class="meta"><div><span class="tag">مطعم</span><span class="tag">سوشيال</span></div><h3>حواوشي — تصاميم سوشيال</h3></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="head"><h2>المهارات</h2><p>مزيج تسويق + تصميم + تطوير</p></div>
+        <div class="skills">
+          <div class="skill card reveal"><strong>التسويق الرقمي</strong><div class="bar"><span style="width:90%"></span></div><small>خطط وحملات</small></div>
+          <div class="skill card reveal"><strong>تصميم الجرافيك</strong><div class="bar"><span style="width:92%"></span></div><small>إعلانات / سوشيال</small></div>
+          <div class="skill card reveal"><strong>تصميم واجهات المستخدم</strong><div class="bar"><span style="width:86%"></span></div><small>UX/UI</small></div>
+          <div class="skill card reveal"><strong>تطوير الويب</strong><div class="bar"><span style="width:84%"></span></div><small>HTML/CSS/JS</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="head"><h2>تواصل معي</h2><p>رد سريع خلال نفس اليوم</p></div>
+        <div class="card reveal" style="padding:22px">
+          <form class="form" id="contact-form" action="mailto:Mohammedhassanalafifi@gmail.com" method="post">
+            <input class="input" name="name" placeholder="الاسم" required>
+            <input class="input" name="email" type="email" placeholder="البريد الإلكتروني" required>
+            <textarea class="textarea" name="message" placeholder="نبذة عن مشروعك..." required></textarea>
+            <button class="btn" type="submit">إرسال</button>
+          </form>
+          <p class="muted small">أو تواصل عبر واتساب: <a href="https://wa.me/970598986585" target="_blank" rel="noopener">+970598986585</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© <span id="year"></span> — MOHAMMED ALAFIFI</div>
+  </footer>
+
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button class="close" aria-label="إغلاق">×</button>
+    <img alt="preview">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
